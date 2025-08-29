@@ -1,4 +1,4 @@
-# Archteroids
+# Asteroids Morpeh
 ![Asteroids](Preview.gif)
 
 Asteroids implementation in Morpeh ECS framework (https://github.com/scellecs/morpeh)
