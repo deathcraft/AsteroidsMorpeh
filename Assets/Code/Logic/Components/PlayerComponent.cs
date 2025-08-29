@@ -1,0 +1,1 @@
+public struct PlayerComponent  : Scellecs.Morpeh.IComponent { }

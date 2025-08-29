@@ -1,0 +1,1 @@
+public struct BulletComponent  : Scellecs.Morpeh.IComponent { }
